@@ -32,6 +32,8 @@ http://www.secretmango.com/jimb/Whitepapers/ptrace/ptrace.html
 
 
 http://forums.devshed.com/programming-42/using-ptrace_getregs-611196.html
+
+
 get args
 https://www.linuxjournal.com/article/6100?page=0,1
 
